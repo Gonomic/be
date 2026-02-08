@@ -1,0 +1,16 @@
+TYPE=VIEW
+query=select `humans`.`persons`.`PersonID` AS `PersonID`,`humans`.`persons`.`PersonGivvenName` AS `PersonGivvenName`,`humans`.`persons`.`PersonFamilyName` AS `PersonFamilyName`,`humans`.`persons`.`PersonDateOfBirth` AS `PersonDateOfBirth`,`humans`.`persons`.`PersonPlaceOfBirth` AS `PersonPlaceOfBirth`,`humans`.`persons`.`PersonDateOfDeath` AS `PersonDateOfDeath`,`humans`.`persons`.`PersonPlaceOfDeath` AS `PersonPlaceOfDeath`,`humans`.`persons`.`PersonIsMale` AS `PersonIsMale`,`humans`.`persons`.`PersonPhoto` AS `PersonPhoto` from `humans`.`persons`
+md5=85dfcae9a4e26fea59fc24175240f828
+updatable=1
+algorithm=0
+definer_user=root
+definer_host=192.168.1.%
+suid=1
+with_check_option=0
+timestamp=0001712781777376604
+create-version=2
+source=select `humans`.`persons`.`PersonID` AS `PersonID`,`humans`.`persons`.`PersonGivvenName` AS `PersonGivvenName`,`humans`.`persons`.`PersonFamilyName` AS `PersonFamilyName`,`humans`.`persons`.`PersonDateOfBirth` AS `PersonDateOfBirth`,`humans`.`persons`.`PersonPlaceOfBirth` AS `PersonPlaceOfBirth`,`humans`.`persons`.`PersonDateOfDeath` AS `PersonDateOfDeath`,`humans`.`persons`.`PersonPlaceOfDeath` AS `PersonPlaceOfDeath`,`humans`.`persons`.`PersonIsMale` AS `PersonIsMale`,`humans`.`persons`.`PersonPhoto` AS `PersonPhoto` from `persons`
+client_cs_name=utf8mb3
+connection_cl_name=utf8mb3_general_ci
+view_body_utf8=select `humans`.`persons`.`PersonID` AS `PersonID`,`humans`.`persons`.`PersonGivvenName` AS `PersonGivvenName`,`humans`.`persons`.`PersonFamilyName` AS `PersonFamilyName`,`humans`.`persons`.`PersonDateOfBirth` AS `PersonDateOfBirth`,`humans`.`persons`.`PersonPlaceOfBirth` AS `PersonPlaceOfBirth`,`humans`.`persons`.`PersonDateOfDeath` AS `PersonDateOfDeath`,`humans`.`persons`.`PersonPlaceOfDeath` AS `PersonPlaceOfDeath`,`humans`.`persons`.`PersonIsMale` AS `PersonIsMale`,`humans`.`persons`.`PersonPhoto` AS `PersonPhoto` from `humans`.`persons`
+mariadb-version=110302
